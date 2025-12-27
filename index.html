@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Learning Journey</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="faviconLearn1.ico">
+</head>
+<body>
+  <header class="topbar">
+    <div class="left">
+      <div id="brand" class="brand-square">🟪</div>
+      <nav id="subjectNav" class="subject-nav"></nav>
+    </div>
+    <div class="right">
+      <input id="searchBox" type="search" placeholder="Search topics..." />
+      <button id="homeBtn" title="Home">Home</button>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- Home -->
+    <section id="home" class="page active">
+      <div class="home-center">
+        <div class="home-card">🟪</div>
+        <h1>Start your learning journey</h1>
+        <p class="hint">Choose a subject from top-left to begin</p>
+      </div>
+    </section>
+
+    <!-- Subject / Topics -->
+    <section id="subjectView" class="page hidden">
+      <div class="subject-left">
+        <div id="topicGrid" class="topic-grid"></div>
+      </div>
+
+      <div class="subject-right">
+        <aside id="subtopicPane" class="subtopic-pane hidden">
+          <h3 id="topicTitle">Topic</h3>
+          <ul id="subtopicList" class="subtopic-list"></ul>
+        </aside>
+
+        <article id="notePane" class="note-pane">
+          <div id="noteCard" class="note-card">
+            <h2 id="noteTitle">Select a subtopic</h2>
+            <p id="noteText">[Note 🔵]</p>
+            <p id="noteLinkPlaceholder"><a id="noteLink" href="#" target="_blank">[Link 🟡]</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" style="text-align:center;">
+  <small>We highly encourage users to explore further or resolve doubts via ‘Message ChatGPT’ below every topic</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
